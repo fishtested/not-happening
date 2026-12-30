@@ -61,7 +61,8 @@ async function loadEvents() {
     const result = await response.json();
 
     const events = result.data.filter(event => {
-        return new Date(event.announcedAt).getTime() >= start;
+        return new Date(event.announcedAt).getTime() >= start
+            && event.format === "in-person";
     });
 
     events.forEach(event => {
