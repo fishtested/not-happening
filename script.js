@@ -46,6 +46,7 @@ function updateCounter() {
     }
 
     document.getElementById("time").textContent = `${totalDaysD} ${totalHoursD} ${totalMinutesD} ${secondsD}`;
+    document.getElementById("totalSeconds").textContent = `that's ${totalSeconds} seconds`;
 
 }
 
