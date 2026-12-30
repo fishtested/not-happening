@@ -8,7 +8,44 @@ function updateCounter() {
     const totalHours = Math.floor((totalSeconds % 86400) / 3600);
     const totalMinutes = Math.floor((totalSeconds % 3600) / 60);
     const seconds = totalSeconds % 60;
-    document.getElementById("time").textContent = `${totalDays} days, ${totalHours} hours, ${totalMinutes} minutes, ${seconds} seconds`;
+    let totalDaysD = "";
+    let totalHoursD = "";
+    let totalMinutesD = "";
+    let secondsD = "";
+    
+    if (totalDays > 1) {
+        totalDaysD = totalDays + ' days';
+    } else if (totalDays === 1) {
+        totalDaysD = totalDays + ' day';
+    } else {
+        totalDaysD = '';
+    }
+
+    if (totalHours > 1) {
+        totalHoursD = totalHours + ' hours'
+    } else if (totalHours === 1) {
+        totalHoursD = totalHours + ' hour'
+    } else {
+        totalHoursD = '';
+    }
+
+    if (totalMinutes > 1) {
+        totalMinutesD = totalMinutes + ' minutes'
+    } else if (totalMinutes === 1) {
+        totalMinutesD = totalMinutes + ' minute'
+    } else {
+        totalMinutesD = '';
+    }
+
+    if (seconds > 1) {
+        secondsD = seconds + ' seconds'
+    } else if (seconds === 1) {
+        secondsD = seconds + ' second'
+    } else {
+        secondsD = '';
+    }
+
+    document.getElementById("time").textContent = `${totalDaysD} ${totalHoursD} ${totalMinutesD} ${secondsD}`;
 
 }
 
