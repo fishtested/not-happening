@@ -62,7 +62,7 @@ async function loadEvents() {
 
     const events = result.data.filter(event => {
         return new Date(event.announcedAt).getTime() >= start
-            && event.format === "in-person";
+            && (event.format === "in-person" || event.format === "both");
     });
 
     events.forEach(event => {
