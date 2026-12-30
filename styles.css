@@ -18,3 +18,13 @@ body {
 #time {
     font-size: 2em;
 }
+#sinceLast {
+    padding: 60px;
+}
+a {
+    color: #ec3750;
+}
+
+.happening {
+    margin-bottom: 10px;
+}
